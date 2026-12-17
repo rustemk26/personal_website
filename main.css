@@ -1,0 +1,28 @@
+.about_me_row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.left{
+    flex: 2;
+}
+.right{
+    flex: 1;
+}
+.projects_div{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.project_img{
+    min-width: 0;
+}
+.jobs_div{
+    display: flex;
+    flex-direction: column;
+}
+.job{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
