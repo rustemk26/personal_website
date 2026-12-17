@@ -12,10 +12,13 @@
 .projects_div{
     display: flex;
     flex-direction: row;
+    justify-content: center; /*center images horizontaly*/
+    align-items: center; /*center images vertically*/
     gap: 20px;
 }
 .project_img{
     min-width: 0;
+    padding: 1%;
 }
 .jobs_div{
     display: flex;
@@ -24,5 +27,5 @@
 .job{
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    gap: 20px;
 }
